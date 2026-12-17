@@ -6,7 +6,6 @@ Official implementation of **METTA (ICLR 2027)**.
 
 Ali Najar, Hosein Hasani, Amir Kooshan Fattah, Yasamin Rajabi, and Mahdieh Soleymani Baghshah
 
-## Repository structure
 
 Each experiment folder is self-contained. Run training commands from the corresponding folder so that local imports resolve correctly.
 
